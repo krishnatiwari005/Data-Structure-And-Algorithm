@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/krishnatiwari005/Leetcode-Solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0455-assign-cookies](https://github.com/krishnatiwari005/Leetcode-Solution/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/krishnatiwari005/Leetcode-Solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0495-teemo-attacking](https://github.com/krishnatiwari005/Leetcode-Solution/tree/master/0495-teemo-attacking) |
 | [0561-array-partition](https://github.com/krishnatiwari005/Leetcode-Solution/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/krishnatiwari005/Leetcode-Solution/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/krishnatiwari005/Leetcode-Solution/tree/master/0628-maximum-product-of-three-numbers) |
@@ -414,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0495-teemo-attacking](https://github.com/krishnatiwari005/Leetcode-Solution/tree/master/0495-teemo-attacking) |
 | [0640-solve-the-equation](https://github.com/krishnatiwari005/Leetcode-Solution/tree/master/0640-solve-the-equation) |
 | [0657-robot-return-to-origin](https://github.com/krishnatiwari005/Leetcode-Solution/tree/master/0657-robot-return-to-origin) |
 | [0844-backspace-string-compare](https://github.com/krishnatiwari005/Leetcode-Solution/tree/master/0844-backspace-string-compare) |
