@@ -11,9 +11,9 @@ public:
         return rev;
     }
     int findMirrorException(vector<int>& nums) {
-        set<int> st(nums.begin(), nums.end());
+        unordered_set<int> st(nums.begin(), nums.end());
         for (int i = 0; i < nums.size(); i++) {
-            if (!st.count(reverse(nums[i]))) {
+            if (st.find(reverse(nums[i])) == st.end()) {
                 return nums[i];
             }
         }
