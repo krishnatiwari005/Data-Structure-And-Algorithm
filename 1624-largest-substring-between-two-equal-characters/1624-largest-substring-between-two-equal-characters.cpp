@@ -1,16 +1,14 @@
 class Solution {
 public:
     int maxLengthBetweenEqualCharacters(string s) {
-        unordered_map<char, set<int>> mp;
-        for (int i = 0; i < s.size(); i++) {
-            mp[s[i]].insert(i);
-        }
+        vector<int> first(26, -1);
         int ans = -1;
-        for (auto& it : mp) {
-            if (it.second.size() > 1) {
-                int a = *it.second.begin();
-                int b = *it.second.rbegin();
-                ans = max(b - a - 1, ans);
+        for (int i = 0; i < s.size(); i++) {
+            int idx = s[i] - 'a';
+            if (first[idx] == -1) {
+                first[idx] = i;
+            } else {
+                ans = max(ans, i - first[idx] - 1);
             }
         }
         return ans;
